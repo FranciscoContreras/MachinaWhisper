@@ -1,0 +1,16 @@
+name: MachinaWhisper
+main: com.machina.machinawhisper.MachinaWhisperPlugin
+version: 1.1.0
+api-version: 1.21
+author: Machina
+description: Context hints via title and action bar only.
+
+commands:
+  whisper:
+    description: Toggle, reload, or preview Machina Whisper
+    usage: /whisper <toggle|reload|preview>
+
+permissions:
+  whisper.admin:
+    description: Reload and manage
+    default: op

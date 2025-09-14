@@ -1,0 +1,161 @@
+engine:
+  period_ticks: 40
+  affect_creative: false
+
+title:
+  fadein: 5
+  stay: 30
+  fadeout: 10
+
+cooldowns:
+  default_seconds: 45
+  lava_proximity_seconds: 45
+  creeper_nearby_seconds: 45
+  low_health_seconds: 30
+  low_hunger_seconds: 60
+  drowning_risk_seconds: 20
+  fall_risk_seconds: 45
+  border_proximity_seconds: 60
+  on_fire_seconds: 30
+  dark_night_seconds: 90
+  biome_welcome_seconds: 600
+  void_fall_seconds: 45
+  suffocation_seconds: 60
+  powder_snow_seconds: 60
+  low_durability_seconds: 120
+  inventory_full_seconds: 90
+  thunderstorm_seconds: 120
+  phantom_risk_seconds: 180
+  pvp_proximity_seconds: 60
+  tnt_primed_seconds: 30
+  bed_not_set_seconds: 300
+  deep_darkness_seconds: 90
+
+triggers:
+  lava_proximity:
+    enabled: true
+    radius: 4
+  low_health:
+    enabled: true
+    health_at_or_below: 6.0
+  low_hunger:
+    enabled: true
+    food_at_or_below: 6
+  creeper_nearby:
+    enabled: true
+    radius: 12
+  drowning_risk:
+    enabled: true
+    air_ticks_at_or_below: 40
+  fall_risk:
+    enabled: true
+    air_gap_blocks: 12
+  border_proximity:
+    enabled: true
+    blocks: 16
+  on_fire:
+    enabled: true
+  dark_night:
+    enabled: true
+    max_light: 4
+  biome_welcome:
+    enabled: true
+    cooldown_seconds: 600
+
+  # New triggers
+  void_fall:
+    enabled: true
+    warn_y: -56
+  suffocation:
+    enabled: true
+  powder_snow:
+    enabled: true
+  low_durability:
+    enabled: true
+    remaining_at_or_below: 12
+  inventory_full:
+    enabled: true
+  thunderstorm:
+    enabled: true
+  phantom_risk:
+    enabled: true
+    ticks_since_rest: 72000
+  pvp_proximity:
+    enabled: true
+    radius: 24
+  tnt_primed:
+    enabled: true
+    radius: 16
+  bed_not_set:
+    enabled: true
+  deep_darkness:
+    enabled: true
+    y_at_or_below: 0
+    max_light: 2
+
+messages:
+  lava_proximity:
+    title: "&6The stone feels warm to the touch."
+    actionbar: "&eLava nearby"
+  low_health:
+    title: "&cYou look hurt."
+    actionbar: "&7Health: &c%health%"
+  low_hunger:
+    title: "&eYour stomach growls."
+    actionbar: "&7Food: &e%food%"
+  creeper_nearby:
+    title: "&2You hear a faint hiss."
+    actionbar: "&aSomething watches you"
+  drowning_risk:
+    title: "&9Your lungs burn."
+    actionbar: "&7Catch a breath"
+  fall_risk:
+    title: "&7The ground falls away below."
+    actionbar: "&fWatch your step"
+  border_proximity:
+    title: "&8The air feels thin."
+    actionbar: "&7World edge in &f%blocks%&7 blocks"
+  on_fire:
+    title: "&cFire bites at your skin."
+    actionbar: "&7Find water"
+  dark_night:
+    title: "&8Shadows gather around you."
+    actionbar: "&7Hostiles may spawn here"
+  biome_welcome:
+    title: "&bYou enter %biome%."
+    actionbar: ""
+
+  # New messages
+  void_fall:
+    title: "&8The void yawns below."
+    actionbar: "&7Mind your footing"
+  suffocation:
+    title: "&7The walls press close."
+    actionbar: "&fClear your head space"
+  powder_snow:
+    title: "&bCold bites at your legs."
+    actionbar: "&7Leather boots help"
+  low_durability:
+    title: "&eYour tool feels fragile."
+    actionbar: "&7Durability: &f%durability%"
+  inventory_full:
+    title: "&7Your pack is stuffed."
+    actionbar: "&fMake some room"
+  thunderstorm:
+    title: "&9The air crackles."
+    actionbar: "&7Storm overhead"
+  phantom_risk:
+    title: "&8Something stirs above."
+    actionbar: "&7You have not slept"
+  pvp_proximity:
+    title: "&cFootsteps in the dark."
+    actionbar: "&7Players nearby"
+  tnt_primed:
+    title: "&6A fuse sputters."
+    actionbar: "&eTNT is lit"
+  bed_not_set:
+    title: "&eNo bed to call home."
+    actionbar: "&7Set your respawn"
+  deep_darkness:
+    title: "&8Blackness surrounds you."
+    actionbar: "&7Place a torch"
